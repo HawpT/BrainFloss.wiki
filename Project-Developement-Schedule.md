@@ -3,6 +3,9 @@
 ## Sprint 1 (Jan 12-14)
 
 ## Sprint 2 (Jan 19-21)
+Tasks:
+1. Create a problem generator. This will be either random, or a pre-made bank of questions.
+2. Create a barebones Android app which is running python code.
 
 ## Sprint 3
 
