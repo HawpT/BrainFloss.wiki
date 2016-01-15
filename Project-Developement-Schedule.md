@@ -4,7 +4,7 @@
 
 ## Sprint 2 (Jan 19-21)
 Tasks:
-1. Create a problem generator. This will be either random, or a pre-made bank of questions.
+1. Create a randomized problem generated for addition and subtraction.
 2. Create a barebones Android app which is running python code.
 
 ## Sprint 3
