@@ -1,10 +1,8 @@
 # Brain Floss Development Schedule
 
-## Sprint 1
-### Jan 12-14
+## Sprint 1 ### Jan 12-14
 
-## Sprint 2
-### Jan 19-21
+## Sprint 2 ### Jan 19-21
 
 ## Sprint 3
 
