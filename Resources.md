@@ -5,4 +5,6 @@ Basic pygame intro and code breakdown -
 UML diagram creations - 
 [link to UML creator](http://creately.com/Draw-UML-and-Class-Diagrams-Online)
 
+[codecademy](codecademy.com) has python tutorials
+
 
