@@ -1,4 +1,4 @@
-![brainfloss](http://oi65.tinypic.com/1kwuf.jpg)![brainfloss](http://oi66.tinypic.com/34erpec.jpg)Welcome to the BrainFloss wiki!
+![](http://oi67.tinypic.com/a0jsqq.jpg)![brainfloss](http://oi65.tinypic.com/1kwuf.jpg)![brainfloss](http://oi66.tinypic.com/34erpec.jpg)Welcome to the BrainFloss wiki!
 
 Levels are going to be associated with a specific difficulty (easy, middle, hard). Additionally, users can select the topic (addition, subtraction, tens/hundreds).
 
