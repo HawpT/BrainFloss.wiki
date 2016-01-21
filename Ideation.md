@@ -1,4 +1,4 @@
-![](file:///Users/aspenhopkins/Desktop/IMG_2611.JPG)Welcome to the BrainFloss wiki!
+[](file:///Users/aspenhopkins/Desktop/IMG_2611.JPG)Welcome to the BrainFloss wiki!
 
 Levels are going to be associated with a specific difficulty (easy, middle, hard). Additionally, users can select the topic (addition, subtraction, tens/hundreds).
 
