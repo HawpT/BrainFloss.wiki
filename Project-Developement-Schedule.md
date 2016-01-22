@@ -17,7 +17,7 @@ Tasks:
 
 6.Training/Hands on with technology selected
 
-## Sprint 3
+## Sprint 3 (Jan 22-Feb 4)
 Tasks:
 
 1. Create a randomized problem generated for addition and subtraction.
@@ -32,7 +32,7 @@ Tasks:
 
 6.User story discussions.
 
-## Sprint 4
+## Sprint 4 (Feb 5 - Feb 18)
 
 1. Data Modeling
 
@@ -44,18 +44,16 @@ Tasks:
 
 5.Add navigational controls
 
-## Release 1
+## Release 1 (Feb 23)
 
-## Sprint 5
+## Sprint 5 (Feb 19 - Mar 3)
 
-## Sprint 6
+## Sprint 6 (Mar 4 - Mar 24)
 
-## Sprint 7
+## Release 2 (Mar 29)
 
-## Release 2
+## Sprint 7 (Mar 25 - Apr 7)
 
-## Sprint 8
+## Sprint 8 (Apr 8 - Apr 21)
 
-## Sprint 9
-
-## Final Release
+## Final Release (Apr 26)
