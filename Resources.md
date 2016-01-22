@@ -7,4 +7,6 @@ UML diagram creations -
 
 [codecademy](codecademy.com) has python tutorials
 
+[User Stories Explained](https://www.mountaingoatsoftware.com/agile/user-stories)
+
 
