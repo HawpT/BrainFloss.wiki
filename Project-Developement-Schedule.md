@@ -15,6 +15,8 @@ Tasks:
 
 5.Assignments
 
+6.Training/Hands on with technology selected
+
 ## Sprint 3
 Tasks:
 
