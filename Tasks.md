@@ -7,4 +7,5 @@
 
 
 Issues
+
 1. Spriter free version has limitations on use-(alternatives?)
