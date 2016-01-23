@@ -4,6 +4,10 @@
 
 3.UML Diagrams?
 
+4.User Stories
+
+5. details on game function
+
 
 
 
