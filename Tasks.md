@@ -3,3 +3,8 @@
 2.Meet Monday after Networks
 
 3.UML Diagrams?
+
+
+
+Issues
+1. Spriter free version has limitations on use-(alternatives?)
