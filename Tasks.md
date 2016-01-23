@@ -1,12 +1,12 @@
-1. Try out our development tools (i.e. Spriter, Python, Pygame)
+* Try out our development tools (i.e. Spriter, Python, Pygame)
 
-2.Meet Monday after Networks
+* Meet Monday after Networks
 
-3.UML Diagrams?
+* UML Diagrams?
 
-4.User Stories
+* User Stories
 
-5. details on game function
+* details on game function
 
 
 
