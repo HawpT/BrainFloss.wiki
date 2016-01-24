@@ -10,3 +10,5 @@ UML diagram creations -
 [User Stories Explained](https://www.mountaingoatsoftware.com/agile/user-stories)
 
 [Program Python/Pygame](http://programarcadegames.com/index.php?lang=en&chapter=python_as_calculator)
+
+[Rapid Game Development in Python - Open Source](http://osdcpapers.cgpublisher.com/product/pub.84/prod.11/m.1?)
