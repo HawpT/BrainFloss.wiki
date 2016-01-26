@@ -64,7 +64,11 @@ Tasks:
 
 1.Animation
 
-2.
+2.User Story discussion
+
+3.Coding 
+
+4.student and teacher logins
 
 ## Release 2 (Mar 29)
 
