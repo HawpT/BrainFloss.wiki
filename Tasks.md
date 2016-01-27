@@ -19,7 +19,7 @@
 1. Spriter free version has limitations on use-(alternatives?)
 
 
-Tasks for 1-25-16 week
+**Tasks for 1-25-16 week**
 
 1. Learn technology - ALL
 
