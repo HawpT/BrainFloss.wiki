@@ -6,7 +6,7 @@ Download and install python 2.7, and remember the directory you installed it to.
 ## Enable Git, Python, and Pip in CMD.exe
 Open the windows **Advanced System Settings** and open the **Environment Variables** dialogue.
 
-In the bottom box, **System Variables**, highlight the **Path **variable, and hit edit. At the bottom of the picture below, you can see I have added the directory to which I installed my python as well as the subfolder scripts. This will enable you to execute python.exe and pip.exe from any directory when you are working in cmd. You don't need to type the .exe either. Now test this out. Type **pip** into cmd. Also, try typing **python**. You should see multiple lines of responses from running those programs. Make sure you re-start cmd before you try this.
+In the bottom box, **System Variables**, highlight the **Path** variable, and hit edit. At the bottom of the picture below, you can see I have added the directory to which I installed my python as well as the subfolder scripts. This will enable you to execute python.exe and pip.exe from any directory when you are working in cmd. You don't need to type the .exe either. Now test this out. Type **pip** into cmd. Also, try typing **python**. You should see multiple lines of responses from running those programs. Make sure you re-start cmd before you try this.
 ![](http://i.imgur.com/0TH7wad.png)
 
 ## Set Up Workspace
