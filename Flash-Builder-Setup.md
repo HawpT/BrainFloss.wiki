@@ -13,7 +13,7 @@ You can either test the game in your browser, or with Adobe Air as a desktop app
 This time, go to the **ActionScript Compiler** on the left. The checkboxes at the bottom are what we are going to change. If you want to run it on a browser, check the **HTML wrapper option**. If not, uncheck it. 
 ![](http://i.imgur.com/Ixk6bk2.png)
 
-If you generate an HTML wrapper, every time you change from testing as a desktop app to a web app, you need to add a single line to the HTML wrapper file: ** index.template.html** To do this, right click the file in the **html-template** folder, and select **open with text editor**
+If you generate an HTML wrapper, every time you change from testing as a desktop app to a web app, you need to add a single line to the HTML wrapper file: **"index.template.html"** To do this, right click the file in the **html-template** folder, and select **open with text editor**
 ![](http://i.imgur.com/sog2zxs.png)
 
 where the **params.*** are listed, add the line:    **params.wmode = "direct"**
