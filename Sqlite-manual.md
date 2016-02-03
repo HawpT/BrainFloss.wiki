@@ -23,3 +23,5 @@
 
 
 [database tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial02/)
+
+[effective Django tutorial](http://www.effectivedjango.com/tutorial/models.html)
