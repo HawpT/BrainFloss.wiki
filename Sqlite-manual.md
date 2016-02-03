@@ -19,6 +19,7 @@
 [SQLite documentation website](https://www.sqlite.org/docs.html)
 
 
-**To store the dbfile to the project directory**
+**Database setup + creating models tutorial**
 
-NAME – The name of your database. If you’re using SQLite, the database will be a file on your computer; in that case, NAME should be the full absolute path, including filename, of that file. The default value, os.path.join(BASE_DIR, 'db.sqlite3'), will store the file in your project directory.
+
+[database tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial02/)
