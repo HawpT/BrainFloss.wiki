@@ -13,3 +13,5 @@
 * To select "select * from first;"
 
 * To quit use ".quit"
+
+[SQLite documentation website](https://www.sqlite.org/docs.html)
