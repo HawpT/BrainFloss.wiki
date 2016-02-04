@@ -18,6 +18,7 @@ I put mine here: **C:\users\kevin\**. Now type **virtualenv brainfloss-workspace
 
 Navigate inside of this new folder. We are now going to grab some useful files from our partner's git.
 Initialize and download their files. 
+
 **git init**
 
 **git remote add origin https://github.com/TheBigTeam/hamath-workspace**
