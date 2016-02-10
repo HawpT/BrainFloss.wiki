@@ -20,9 +20,6 @@ Now navigate to where you want to put your workspace. I put mine here: **C:\user
 
 **git pull origin master**
 
-Now to make sure we are all using the same version of software, we just downloaded a requirements.txt among other things. We are going to pip the contents of that file. 
-**pip install -r requirements.txt**
-
 Now we should have installed Django 1.9.2 in the sandbox, as well as updated our pip to 8.0.2 in case it wasn't already current.
 
 Now if you type dir into cmd, you should see something like this
