@@ -20,15 +20,13 @@ Tasks:
 ## Sprint 3 (Jan 22-Feb 4)
 Tasks:
 
-1. Create a bare bones Android app which is running python code. Pycharm - Kevin
+1. Create a bare bones web app which is running jscript code. 
 
-2.Prototype Sprite - Colette
+2.Prototype Sprite 
 
-3.Prototype Python/Pygame -
+4.Detailed drawings of Concept
 
-4.Detailed drawings of Concept-Aspen
-
-5.User story discussions. -ALL
+5.User story discussions
 
 ## Sprint 4 (Feb 5 - Feb 18)
 
@@ -43,21 +41,19 @@ Tasks:
 
 ## Release 1 (Feb 23)
 
-* Screen 7 from drawings on paper-(level select)
-
 * Plain text - Math Problem (random) 
 
-* Soccer player with problem on Jersey
+* Two players on screen
 
-* ball in the game-not moving or clickable
+* Ball is the submit button for the problem
 
 ## Sprint 5 (Feb 19 - Mar 3)
 
-2.New user story for Teacher
+2. New user story for Teacher
 
-3.New user story for Student
+3. New user story for Student
 
-4.Add navigational controls
+4. Add navigational controls
 
 ## Sprint 6 (Mar 4 - Mar 24)
 
