@@ -33,15 +33,13 @@ Tasks:
 ## Sprint 4 (Feb 5 - Feb 18)
 
 
-1.Game Prototype
+1. Game Prototype, repeatable random problems
 
-2. Create a randomized problem generated for addition and subtraction.  Pycharm -Jacob
+2. Create a randomized problem generated for addition and subtraction which has levels enabled.
 
--addition sum != 2 digit //level 1 sum <=9//level 2 sum <=19//level 3 sum <=28
- 
--subtraction after level 3-----use same curve--no negative//bigger number = numerator
+3. Django server, running locally, serves the HTML with our game embedded
 
-3. Flow Diagram
+4. Django server can talk to the MySQL database. 
 
 ## Release 1 (Feb 23)
 
