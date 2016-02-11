@@ -30,7 +30,6 @@ Tasks:
 
 ## Sprint 4 (Feb 5 - Feb 18)
 
-
 1. Game Prototype, repeatable random problems
 
 2. Create a randomized problem generated for addition and subtraction which has levels enabled.
@@ -49,11 +48,11 @@ Tasks:
 
 ## Sprint 5 (Feb 19 - Mar 3)
 
-2. New user story for Teacher
+1. New user story for Teacher
 
-3. New user story for Student
+2. New user story for Student
 
-4. Add navigational controls
+3. Add navigational controls
 
 ## Sprint 6 (Mar 4 - Mar 24)
 
