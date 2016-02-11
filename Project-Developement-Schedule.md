@@ -18,6 +18,7 @@ Tasks:
 6.Training/Hands on with technology selected
 
 ## Sprint 3 (Jan 22-Feb 4)
+
 Tasks:
 
 1. Create a bare bones web app which is running jscript code. 
