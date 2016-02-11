@@ -1,6 +1,6 @@
 Hey guys here are links to using github.  
 
-[read to learn using github](https://guides.github.com/activities/hello-world/)
+[read to learn about using github](https://guides.github.com/activities/hello-world/)
 
 this link shows the commands you enter into linux or terminal to pull and commit or push
 
