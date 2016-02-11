@@ -41,11 +41,17 @@ Tasks:
 
 ## Release 1 (Feb 23)
 
-* Plain text - Math Problem (random) 
+* Random Math Problem (random) 
 
-* Two players on screen
+* Ball in the game
 
-* Ball is the submit button for the problem
+* Whole field with sprite(not moving)
+
+* Django server working locally - serving html that has javascript
+
+* Django server talks to database
+
+* 2 menus -Ball click for starting game -game screen
 
 ## Sprint 5 (Feb 19 - Mar 3)
 
