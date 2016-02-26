@@ -3,9 +3,9 @@
 
 1.Login for Student and Teacher -Jacob
 
-2.Database working and holding data
+2.Database working and holding data - scores from level one- can tell when student wins
 
-3.
+3.Level one working
 
-4.
+4.Teacher can add students
 
