@@ -14,13 +14,16 @@ the pull process (commands you enter in terminal)
 
 //starts a new git in the current directory
 
+
 **git remote add origin https://github.com/HawpT/BrainFloss**
 
 //this sets 'origin' to our github URL
 
+
 **git pull origin master**
 
 //this downloads the current files from 'origin' on the 'master' branch
+
 
 **git add <file name 1> <file name 2> <etc...>**
 
@@ -34,9 +37,11 @@ the pull process (commands you enter in terminal)
 
 //files and folders in the directory /usr/src
 
+
 **git rm <file 1> <file 2> <etc..>**
 
 //remove files from the GIT
+
 
 **git commit -m "message about what you changed"**
    
@@ -44,9 +49,11 @@ the pull process (commands you enter in terminal)
 
 //to your local files if it can
 
+
 **git status** or **git checkout**
 
-//these commands lets you see what has changed in your local files     
+//these commands lets you see what has changed in your local files  
+   
 
 **git push origin master **
 
