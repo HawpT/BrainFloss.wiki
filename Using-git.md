@@ -34,7 +34,7 @@ the pull process (commands you enter in terminal)
 
 //files and folders in the directory /usr/src
 
-**git rm <file name 1> <file name 2> <etc...> **
+**git rm <file 1> <file 2> <etc..>**
 
 //remove files from the GIT
 
