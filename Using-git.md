@@ -26,5 +26,5 @@ to your local files if it can
 **git status** or **git checkout** these commands lets you see what has changed in your local files  
    
 
-**git push origin master ** after you have committed, upload your commit to 'origin' on the 'master' branch
+**git push origin master** after you have committed, upload your commit to 'origin' on the 'master' branch
 
